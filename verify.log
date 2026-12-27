@@ -1,0 +1,9 @@
+Python exact DP (row sums) agrees n=0..5000; table max n=20000
+brute force agrees n<=16
+structural doubling/boundary checks pass all m<= 20000
+negative controls rejected
+ALL CHECKS PASS
+modcheck (1e9+7, 998244353, 2^64) agrees all m<= 20000
+agrees prior same-day table n<=10000
+a(20000) digits 5714
+table sha256 27afba8fc50546a0773bcaeff11f43589617ee8a1ebd73368a69a0909c474389

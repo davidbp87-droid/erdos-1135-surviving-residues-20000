@@ -1,0 +1,49 @@
+checkpoint 500
+checkpoint 1000
+checkpoint 1500
+checkpoint 2000
+checkpoint 2500
+checkpoint 3000
+checkpoint 3500
+checkpoint 4000
+checkpoint 4500
+checkpoint 5000
+checkpoint 5500
+checkpoint 6000
+checkpoint 6500
+checkpoint 7000
+checkpoint 7500
+checkpoint 8000
+checkpoint 8500
+checkpoint 9000
+checkpoint 9500
+checkpoint 10000
+checkpoint 10500
+checkpoint 11000
+checkpoint 11500
+checkpoint 12000
+checkpoint 12500
+checkpoint 13000
+checkpoint 13500
+checkpoint 14000
+checkpoint 14500
+checkpoint 15000
+checkpoint 15500
+checkpoint 16000
+checkpoint 16500
+checkpoint 17000
+checkpoint 17500
+checkpoint 18000
+checkpoint 18500
+checkpoint 19000
+checkpoint 19500
+checkpoint 20000
+done N=20000
+Python exact DP (row sums) agrees n=0..5000; table max n=20000
+brute force agrees n<=16
+structural doubling/boundary checks pass all m<= 20000
+negative controls rejected
+ALL CHECKS PASS
+modcheck (1e9+7, 998244353, 2^64) agrees all m<= 20000
+27afba8fc50546a0773bcaeff11f43589617ee8a1ebd73368a69a0909c474389  a076227_ext.txt
+ALL CHECKS PASS
