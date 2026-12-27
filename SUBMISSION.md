@@ -13,6 +13,12 @@ to n=5000, brute force n<=16, OEIS a(0..39)/a(100), full-table
 structural doubling/boundary checks, three-modulus second
 implementation full range, negative controls, clean-copy run.
 
+Limitation (reviewer verdict 2026-12-27, submission f7vab8,
+https://erdosproblemaday.com/submission/f7vab8, VERIFIED): the
+table extends the author's earlier table to n=10000; a still longer
+table would not tell us anything new about the Collatz problem
+itself. Values unchanged.
+
 Signed David Balsa <davidbp87@gmail.com>, consent yes.
 AI disclosure: Muse (Meta) Spark 1.3. David authorised the work and
 did not personally check the mathematics. No peer review.
