@@ -93,4 +93,9 @@ regenerating: `gzip -dc a076227_ext.txt.gz > a076227_ext.txt`.
 Finite table only; no progress on the Collatz conjecture itself, no
 prize claim. Novelty is a dated search result only. The word
 characterisation and Terras F(k) identity are cited inputs; the
-computation itself depends on neither.
+computation itself depends on neither. Reviewer limitation
+(2026-12-27, Erdős Problem a Day submission f7vab8,
+https://erdosproblemaday.com/submission/f7vab8, verdict VERIFIED):
+this table extends the author's earlier table to n=10000, and a
+still longer table would not tell us anything new about the Collatz
+problem itself. The values in the table are unchanged by this note.
